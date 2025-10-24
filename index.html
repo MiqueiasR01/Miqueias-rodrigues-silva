@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio de Miqueias Silva</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/estilo.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Miqueias<span>Dev</span></div>
+        <nav class="nav">
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Construindo o futuro com tecnologia e propósito</h1>
+            <p>Sou estudante de Engenharia de Software, unindo inovação, design e código para transformar ideias em
+                realidade.</p>
+            <a href="#sobre" class="btn">Explorar Portfólio</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container sobre-container">
+            <div class="sobre-img">
+                <img src="./img/minha-foto.jpg" alt="Foto de Miqueias Silva">
+            </div>
+            <div class="sobre-texto">
+                <h2>Sobre Mim</h2>
+                <p>Meu nome é Miqueias Silva, e este é o meu portfólio digital. Aqui compartilho projetos, aprendizados
+                    e experiências que refletem minha jornada acadêmica e profissional.
+                    Fascinado pela tecnologia desde a infância, ao longo dos anos busquei me aprofundar ainda mais na
+                    área,
+                    hoje sou acadêmico do curso de Engenharia de Software e busco a cada dia melhorar e aumentar o meu
+                    conhecimento na área.
+                    Dentre todas as opções de carreira dentro da área de TI, a de desenvolvimento web foi a que encheu
+                    os meus olhos logo que conheci,
+                    especificamente, o desenvolvimento fullstack, estou aperfeiçoando as minhas habilidades na esperança
+                    de conseguir alcançar o meu objetivo,
+                    que é ingressar na área de tecnologia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="formacao" class="certificados">
+        <div class="container">
+            <h2>Formação</h2>
+            <ul class="cards-formation">
+                <li class="formation">Engenharia de Software – Uninter</li>
+                <li class="formation">Ensino Médio – Unidade Escolar Osvaldo da Costa e Silva</li>
+                <li class="formation">Fundamentos de Redes – Cisco Networking Academy</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="portfolio" class="projetos">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <div class="grid">
+                <div class="projeto-card">
+                    <div class="projeto-img img1"></div>
+                    <h3>Portfólio Profissional</h3>
+                    <p>Este portfólio, que contém informações pessoais e acadêmicas sobre mim.</p>
+                    <a href="https://github.com/MiqueiasR01/Miqueias-rodrigues-silva" target="_blank"
+                        class="btn-projeto">Ver Projeto</a>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-img img2"></div>
+                    <h3>Projeto Foca</h3>
+                    <p>Projeto criativo feito apenas com HTML e CSS, para aprendizado e exploração da estética e
+                        usabilidade.</p>
+                    <a href="https://github.com/MiqueiasR01/foca-site" target="_blank" class="btn-projeto">Ver
+                        Projeto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <p>Quer conversar sobre tecnologia, design ou colaborações?
+                Vamos nos conectar!</p>
+
+            <section id="contato" class="contato">
+                <div class="container">
+                    <h2>Entre em Contato</h2>
+                    <p>Envie uma mensagem, dúvida ou sugestão. Terei prazer em responder!</p>
+
+                    <form class="contato-form" id="form-contato" action="https://formsubmit.co/miqueiasbrasilino01@gmail.com" 
+                        method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://seusite.com/obrigado.html">
+
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5"
+                                placeholder="Digite sua mensagem"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    </form>
+
+                    <!-- Mensagem de status -->
+                    <div id="status" class="status"></div>
+                </div>
+            </section>
+            <div class="social">
+                <a class="email" href="mailto:miqueiasbrasilino01@gmail.com">📧 Email</a>
+                <a class="linkedin"
+                    href="https://www.linkedin.com/in/miqueias-silva-06851a207?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">💼
+                    LinkedIn</a>
+                <a class="github" href="https://github.com/MiqueiasR01">🌐 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 Miqueias Silva — Criado com paixão e tecnologia ⚡</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
